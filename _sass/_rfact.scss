@@ -1,0 +1,92 @@
+// Project-specific figure controls. Typography and page layout come from the site theme.
+.rfact, .paper-project {
+  .authors { margin: .85rem 0 .25rem; }
+  .equal, .method, figure small, .key, #counter { color: var(--global-text-color-light); }
+  .equal, figure small, .key, #counter { font-size: .8125rem; }
+  .workbench {
+    display: grid;
+    grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+  figure { margin: 0; }
+  .scene {
+    position: relative;
+    background: #f8f9fa;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 4px;
+  }
+  .drawing { display: block; width: 100%; height: auto; }
+  .hit { cursor: pointer; }
+  .hit:hover { filter: brightness(1.12); }
+  button {
+    font: inherit;
+    color: var(--global-text-color);
+    background: var(--global-bg-color);
+    cursor: pointer;
+  }
+  button:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+  .pin {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 1px solid var(--global-theme-color);
+    color: var(--global-theme-color);
+    width: 1.65rem;
+    height: 1.65rem;
+    padding: 0;
+    font-size: .875rem;
+    line-height: 1;
+    font-weight: 600;
+    &::after { content: ""; position: absolute; inset: -5px; }
+    &[aria-pressed="true"] { background: var(--global-theme-color); color: white; }
+  }
+  .pin-array { left: 15.7%; top: 22.8%; }
+  .pin-probes { left: 29.3%; top: 70.3%; }
+  .pin-traces { left: 61.7%; top: 21.4%; }
+  .pin-lce { left: 69%; top: 62.5%; }
+  .waves { stroke-width: 1.8; stroke-dasharray: 5 7; animation: rf-transmit 2.2s linear infinite; }
+  [data-active="probes"] .lamp, [data-active="traces"] .traces { animation: rf-glow 1.6s ease-in-out infinite alternate; }
+  [data-active="lce"] .specimen {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: rf-shorten 3s ease-in-out infinite alternate;
+  }
+  .scan-sample { animation: sample-travel 3s ease-in-out infinite alternate; }
+  .muscle { transform-box: fill-box; transform-origin: center; animation: pneumatic-contraction 2.5s ease-in-out infinite alternate; }
+  .paused .drawing * { animation-play-state: paused; }
+  figcaption, .parts, .browse, .key { display: flex; align-items: center; }
+  figcaption { gap: .8rem; flex-wrap: wrap; padding-top: .45rem; }
+  .key { gap: .3rem; }
+  .rf-line { width: 1rem; border-top: 2px dashed #428361; }
+  .film-swatch { width: .9rem; height: .4rem; background: #d99b62; }
+  #motion, .browse button {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 3px;
+    padding: .1rem .45rem;
+    font-size: .8125rem;
+  }
+  #motion { margin-left: auto; }
+  .reader h3 { margin: 0; }
+  .reader p { margin: .45rem 0; font-size: .9375rem; }
+  .reader .method { margin-top: 0; font-size: .8125rem; }
+  .reader a { font-size: .875rem; }
+  .browse { gap: .6rem; margin-top: .65rem; }
+  .parts { flex-wrap: wrap; gap: .4rem 1.1rem; margin-top: 1rem; border-bottom: 1px solid var(--global-divider-color); }
+  .parts button { border: 0; border-bottom: 2px solid transparent; padding: .35rem 0; font-size: .875rem; }
+  .parts button[aria-pressed="true"] { color: var(--global-theme-color); border-color: currentColor; font-weight: 600; }
+  [hidden] { display: none !important; }
+  @media (max-width: 640px) {
+    .post-header .post-title { font-size: 2rem; }
+    .workbench { grid-template-columns: 1fr; gap: 1rem; }
+  }
+}
+@keyframes rf-transmit { to { stroke-dashoffset: -48; } }
+@keyframes rf-glow { to { filter: drop-shadow(0 0 3px #c28424) brightness(1.25); } }
+@keyframes rf-shorten { to { transform: scaleX(.89); } }
+
+@keyframes sample-travel { to { transform: translate(5px, -2px); } }
+@keyframes pneumatic-contraction { to { transform: scale(.94, 1.15); } }

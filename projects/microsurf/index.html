@@ -1,0 +1,47 @@
+---
+layout: paper-project
+permalink: /projects/microsurf/
+project: MicroSurf
+title: "MicroSurf: Guiding Energy Distribution inside Microwave Oven with Metasurfaces"
+authors: [Yiwen Song, Hao Pan, Longyuan Ge, Lili Qiu, Swarun Kumar, Yi-Chao Chen]
+venue: ACM MobiCom 2024
+year: 2024
+paper: https://doi.org/10.1145/3636534.3690697
+license: CC BY-NC 4.0
+license_url: https://creativecommons.org/licenses/by-nc/4.0/
+abstract: >-
+  Microwave ovens have become an essential cooking appliance owing to their convenience and efficiency. However, microwave ovens suffer from uneven distribution of energy, which causes prolonged delays, unpleasant cooking experiences, and even safety concerns. Despite significant research efforts, current solutions remain inadequate. In this paper, we first conduct measurement studies to understand the energy distribution for 10 microwave ovens and show their energy distribution in both 2D and 3D is very skewed, with notably lower energy levels at the center of the microwave cavity, where food is commonly placed. To tackle this challenge, we propose a novel methodology to enhance the performance of microwave ovens. Our approach begins with the development of a measurement driven model of a microwave oven. We construct a detailed 3D model in the High Frequency Structure Simulator (HFSS) and use real temperature measurements from a microwave to derive critical parameters relevant to the appliance’s functionality (e.g., operating frequency, waveguide specifications). We then develop a novel approach that optimizes the design and placement of a low-cost passive metasurface for a given heating objective. Using extensive experiments, we demonstrate the efficacy of our approach across diverse food, optimization objectives, and microwave ovens.
+scene: project-scenes/microsurf.svg
+caption: Oven cutaway and thermal readout · schematic
+parts:
+  - id: cavity
+    name: Oven cavity
+    method: Measuring uneven heating
+    x: 12
+    y: 32
+    note: Reflections inside the metal chamber produce hot and cold spots. Across ten ovens, the researchers found that the center, where food is commonly placed, often received less energy.
+  - id: surface
+    name: Passive metasurface
+    method: Changing the reflected wave
+    x: 39
+    y: 29
+    note: A patterned surface inside the cavity changes the phase of reflected microwaves. Its pattern and position are chosen for a particular goal, such as heating food more evenly.
+  - id: model
+    name: Oven model
+    method: Measurement-guided design
+    x: 76
+    y: 22
+    note: Temperature measurements from the actual oven help refine its simulated geometry and operating parameters. The resulting model lets the researchers compare candidate surfaces before testing them in the appliance.
+  - id: thermal
+    name: Thermal readout
+    method: Experimental validation
+    x: 86
+    y: 67
+    note: Thermal images reveal where the food warmed during a test. The team evaluated both uniform heating and selective patterns, including heating different corners of bread.
+materials_title: Paper and presentation
+materials:
+  - label: Conference slides (PDF)
+    url: https://yichao0319.github.io/assets/publications/mobicom24_song_slides.pdf
+  - label: Authors’ paper (PDF)
+    url: https://yichao0319.github.io/assets/publications/mobicom24_song.pdf
+---

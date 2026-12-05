@@ -1,0 +1,42 @@
+<svg class="drawing" viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" aria-labelledby="drawing-title" role="img">
+  <title id="drawing-title">Illustrated RF workspace with six antennas around a raised elastomer strip, printed conductors, and LED probes.</title>
+  <defs>
+    <linearGradient id="plate" x2=".8" y2="1"><stop stop-color="#faf9ef"/><stop offset="1" stop-color="#dce0d3"/></linearGradient>
+    <linearGradient id="board" x2="1" y2="1"><stop stop-color="#789a86"/><stop offset=".55" stop-color="#406652"/><stop offset="1" stop-color="#2f4c40"/></linearGradient>
+    <linearGradient id="film" x2="0.3" y2="1"><stop stop-color="#ffdd96"/><stop offset=".5" stop-color="#e9ad6b"/><stop offset="1" stop-color="#cd7046"/></linearGradient>
+    <pattern id="paper-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#87988a" stroke-width=".6" opacity=".33"/></pattern>
+    <pattern id="bench-grid" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="matrix(1 -.34 .88 .45 0 0)"><path d="M18 0H0V18" fill="none" stroke="#788b7c" stroke-width=".65" opacity=".38"/></pattern>
+    <g id="antenna" stroke-linejoin="round">
+      <path d="m-23 1 30 8 20-7-30-7z" fill="#c7cec0" stroke="#788b7c"/>
+      <path d="m-23 1 30 8v3l-30-8z" fill="#9aa99d"/><path d="m7 9 20-7v3L7 12z" fill="#718579"/>
+      <path d="m-5 1 6 2v-27h-6z" fill="#afb9a9" stroke="#627568"/>
+      <path d="m1 3 5-2v-27l-5 2z" fill="#7d8f80"/>
+      <path d="m-20-72 37 10 3 44-37-10z" fill="url(#board)" stroke="#314e40" stroke-width="1.4"/>
+      <path d="m17-62 4-2 3 44-4 2z" fill="#364b40"/><path d="m-20-72 4-2 37 10-4 2z" fill="#b1c1ae"/>
+      <path d="m-15-66 27 7 2 31-27-7z" fill="#b2bd95" stroke="#d2d2b1"/>
+      <path d="m-11-61 19 5 1 21-19-5z" fill="#c7cca6"/>
+      <g fill="#d9dac7"><circle cx="-16" cy="-68" r="1"/><circle cx="14" cy="-60" r="1"/><circle cx="-14" cy="-32" r="1"/><circle cx="16" cy="-24" r="1"/></g>
+    </g>
+    <g id="led"><path d="m-8 0 9 3 8-3-9-3z" fill="#4d6858" stroke="#364d40"/><path d="M-1.5 0v-4h3v4" fill="#b8c499"/><circle class="lamp" cy="-5.5" r="3.4" fill="#bef46a" stroke="#769a44" stroke-width=".8"/></g>
+  </defs>
+  <rect width="720" height="360" fill="url(#paper-grid)"/>
+  <g fill="none" stroke="#758a78" stroke-width="1.3"><path d="M26 32v-7h7m654 0h7v7M26 327v7h7m654 0h7v-7"/></g>
+  <path d="m56 218 394-139 231 109-393 143z" fill="#a0ad9a" opacity=".25"/>
+  <path d="m43 201 402-142 233 109-400 147z" fill="url(#plate)" stroke="#607265" stroke-width="1.5"/>
+  <path d="m43 201 402-142 233 109-400 147z" fill="url(#bench-grid)"/>
+  <path d="m43 201 235 114v9L43 209z" fill="#adb9a9" stroke="#738273"/>
+  <path d="m278 315 400-147v8L278 324z" fill="#8b9e8e" stroke="#677a6b"/>
+  <g fill="#80907e"><ellipse cx="65" cy="202" rx="4" ry="1.7"/><ellipse cx="445" cy="68" rx="4" ry="1.7"/><ellipse cx="279" cy="307" rx="4" ry="1.7"/><ellipse cx="654" cy="169" rx="4" ry="1.7"/></g>
+  <g class="hardware hit" data-hit="array">
+    <use href="#antenna" transform="translate(183 174) scale(.89)"/><use href="#antenna" transform="translate(258 148) scale(.89)"/><use href="#antenna" transform="translate(333 122) scale(.89)"/>
+    <use href="#antenna" transform="translate(558 181) scale(-.86 .86)"/><use href="#antenna" transform="translate(586 204) scale(-.86 .86)"/><use href="#antenna" transform="translate(614 227) scale(-.86 .86)"/>
+  </g>
+  <g class="waves" fill="none" stroke="#428361" stroke-linecap="round"><path d="M187 126Q225 167 344 174"/><path d="M261 102Q294 151 359 168"/><path d="M339 80Q366 120 381 159"/><path d="M551 141Q475 131 413 149"/><path d="M577 162Q501 145 421 151"/><path d="M606 186Q519 163 434 153"/></g>
+  <g class="hit" data-hit="probes"><use href="#led" x="253" y="201"/><use href="#led" x="290" y="216"/><use href="#led" x="327" y="232"/><use href="#led" x="449" y="188"/><use href="#led" x="485" y="174"/></g>
+  <g fill="#95a596" stroke="#697b6c"><path d="m290 197 6 3v-25l-6-3zm6 3 6-2v-25l-6 2z"/><path d="m441 146 6 3v-25l-6-3zm6 3 6-2v-25l-6 2z"/></g>
+  <g class="specimen">
+    <g class="hit" data-hit="lce"><path d="m277 171 149-53 37 15-149 54z" fill="url(#film)" stroke="#996040" stroke-width="1.4"/><path d="m314 187 149-54v5l-149 54z" fill="#b87148" stroke="#875d43"/><path d="m277 171 37 16v5l-37-16z" fill="#e7a369" stroke="#986447"/></g>
+    <g class="hit traces" data-hit="traces" transform="matrix(1 -.355 .89 .37 286 172)" fill="none" stroke-linecap="round"><path d="M0 0h129q6 0 6 5t-6 5H8q-6 0-6 5t6 5h121q6 0 6 5t-6 5H0" stroke="#775f47" stroke-width="5"/><path d="M0 0h129q6 0 6 5t-6 5H8q-6 0-6 5t6 5h121q6 0 6 5t-6 5H0" stroke="#f5e4b2" stroke-width="2.7"/></g>
+  </g>
+  <g fill="none" stroke="#4f6957" stroke-width="1.25"><path d="M177 119 141 82h-28"/><path d="M291 212 249 253h-38"/><path d="m384 144 23-67h37"/><path d="m412 156 45 69h40"/></g>
+</svg>

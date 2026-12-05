@@ -1,0 +1,47 @@
+---
+layout: paper-project
+permalink: /projects/pasta/
+project: PASTA
+title: Pneumatically-Actuated Liquid Metal-Based Frequency Reconfigurable Antenna
+authors: [Yiwen Song, Aditya Bharambe, Dinesh K. Patel, Barbara Zhuo, Mason Zadan, Carmel Majidi, Swarun Kumar]
+venue: Advanced Science 13, e12996 · first published online in 2025
+year: 2025
+paper: https://doi.org/10.1002/advs.202512996
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+abstract: >-
+  Software‐defined radios and cognitive radios can switch their operating frequency across a wide range. Although analog and digital circuits enable cross‐frequency operation of much of the RF frontend, there is a lack of practical antennas that are frequency‐reconfigurable over such a wide range. Prior rigid antennas are either narrow‐band with high radiation efficiency, or wide‐band with low radiation efficiency. This study presents a soft, stretchable, compact, omnidirectional liquid metal composite antenna system to enable high radiation efficiency when reconfiguring to different frequencies across a wide band. On the hardware front, an extendable multi‐branch stretchable liquid metal based antenna geometry is optimized that preserves high efficiency when switching across a wide range of frequencies. On the software front, a control algorithm is incorporated that ensures that the antenna automatically configures to the optimal received signal strength. The antenna design enables a strain limit of 33% for two independent actuatable branches, further enabling a switchable operating frequency range across 1–5 GHz. Experimental characterization demonstrates that PASTA reduces the radiation loss by 10–20 dB over the operating frequency range compared to state‐of‐the‐art rigid and flexible antennas.
+scene: project-scenes/pasta.svg
+caption: Two-branch antenna and tuning loop · schematic
+parts:
+  - id: branches
+    name: Antenna branches
+    method: Frequency reconfiguration
+    x: 38
+    y: 23
+    note: Two independently adjustable branches cover different parts of the operating band. Changing their lengths shifts the frequencies at which the antenna resonates.
+  - id: muscles
+    name: Air muscles
+    method: Pneumatic actuation
+    x: 55
+    y: 49
+    note: Braided McKibben actuators pull on the antenna branches as their internal pressure changes. This lets the radio adjust each branch separately.
+  - id: conductor
+    name: Printed conductor
+    method: Stretchable antenna fabrication
+    x: 23
+    y: 60
+    note: A silver and liquid-metal composite ink forms conductive traces on silicone. A second silicone layer seals the pattern, which stays conductive as the antenna changes shape.
+  - id: feedback
+    name: Feedback controller
+    method: Signal-strength tuning
+    x: 84
+    y: 28
+    note: The controller starts with a configuration for the requested frequency, then adjusts the pneumatic drive using received signal strength. Feedback compensates for differences between fabricated antennas and their surroundings.
+materials_title: Supporting information
+materials:
+  - label: Supplementary characterization and methods (PDF)
+    url: https://pmc-oa-opendata.s3.amazonaws.com/PMC12850249.1/ADVS-13-e12996-s001.pdf
+  - label: Open-access article and figures
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12850249/
+---

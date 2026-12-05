@@ -1,0 +1,47 @@
+---
+layout: paper-project
+permalink: /projects/2ace/
+project: 2ACE
+title: "2ACE: Spectral Profile-driven Multi-resolutional Compressive Sensing for mmWave Channel Estimation"
+authors: [Yiwen Song, Changhan Ge, Lili Qiu, Yin Zhang]
+venue: ACM MobiHoc 2023
+year: 2023
+paper: https://dl.acm.org/doi/10.1145/3565287.3610252
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+abstract: >-
+  Channel estimation is critical to millimeter-wave capability. Unlike sub-6 GHz WiFi, commercial-off-the-shelf 60 GHz WiFi devices adopt a single RF-chain and can only report the combined received signal strength (RSS) instead of the antenna-wise channel state information (CSI). Therefore, recovering the CSI using a limited number of RSS measurements is important but faces the following challenges: (i) solving a non-convex objective is hard and computationally heavy, (ii) the estimation error is high with insufficient RSS measurements, and (iii) channel fluctuates dynamically. To jointly tackle them, we propose 2ACE, an Accelerated and Accurate Channel Estimation approach using spectral profile-driven multiresolutional compressive sensing. Our thorough experiments show that 2ACE yields 2–8 dB reduction in CSI estimation error, 1–5 dB improvement in beamforming performance, and 5°–10° reduction in angle-of-departure estimation error over the existing schemes.
+scene: project-scenes/2ace.svg
+caption: From beam measurements to a channel estimate · schematic
+parts:
+  - id: link
+    name: RF link
+    method: Beam probing at 60 GHz
+    x: 8
+    y: 12
+    note: The access point and station probe the 60 GHz link with different transmit and receive beam settings. For each pair of settings, the station’s single RF chain reports one combined received signal strength. Those readings and their corresponding settings are the inputs to 2ACE.
+  - id: profile
+    name: Spectral profile
+    method: How channel energy is distributed
+    x: 56
+    y: 12
+    note: A spectral profile describes how much of the channel’s energy its strongest spatial modes carry. Each mode’s energy is the square of a singular value of the channel matrix. For a 32 × 32 channel, one profile in the paper requires the strongest three modes together to carry at least 75% of the energy and the strongest six to carry at least 95%. When measurements are scarce, these bounds help 2ACE narrow down which channel matrices fit the readings.
+  - id: recovery
+    name: Multi-resolution recovery
+    method: Compressive sensing
+    x: 12
+    y: 63
+    note: A few propagation paths can dominate a millimeter-wave link. 2ACE exploits that structure and uses measurements at different resolutions to recover the channel from a limited set of probes.
+  - id: csi
+    name: Channel estimate
+    method: Beamforming and direction finding
+    x: 84
+    y: 63
+    note: The recovered channel describes the relative amplitudes and phases across antenna pairs. The team used it to predict signal strength for other beam settings and evaluated how well it supported beamforming and angle-of-departure estimation.
+materials_title: Paper and source code
+materials:
+  - label: Published paper (ACM Digital Library)
+    url: https://dl.acm.org/doi/10.1145/3565287.3610252
+  - label: Authors’ source code, codebooks, and testbed documentation
+    url: https://github.com/gavinsyw/2ACE-mmWave-Channel-Estimation
+---

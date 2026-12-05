@@ -1,0 +1,47 @@
+---
+layout: paper-project
+permalink: /projects/ossisense/
+project: OssiSense
+title: Towards Seeing Bones at Radio Frequency
+authors: [Yiwen Song, Hongyang Li, Kuang Yuan, Ran Bi, Swarun Kumar]
+venue: ACM MobiSys 2026
+year: 2026
+paper: https://doi.org/10.1145/3745756.3809223
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+abstract: >-
+  Wireless sensing literature has long aspired to achieve X-ray-like vision at radio frequencies. Yet, state-of-the-art wireless sensing literature has yet to generate the archetypal X-ray image: one of the bones beneath flesh. In this paper, we explore OssiSense, a penetration-based RF-imaging system for imaging bones at mm-resolution, one that significantly exceeds prior penetration-based RF imaging literature. Indeed the long wavelength, significant attenuation and complex diffraction that occur as RF propagates through flesh, have long limited imaging resolution (to several centimeters at best). We address these concerns through a novel penetration-based synthetic aperture algorithm, coupled with a learning-based pipeline to correct for diffraction-induced artifacts. A detailed evaluation of meat models demonstrates a resolution improvement from sub-decimeter to sub-centimeter over prior art in RF penetrative imaging.
+scene: project-scenes/ossisense.svg
+caption: Transmission scan and reconstruction · schematic
+parts:
+  - id: horns
+    name: Antenna pair
+    method: Transmission measurement
+    x: 11
+    y: 32
+    note: One horn antenna transmits through the sample while the opposing antenna receives. The instrument records both the magnitude and phase of the transmitted signal at several frequencies.
+  - id: stage
+    name: Sample stage
+    method: Mechanical scan
+    x: 34
+    y: 77
+    note: The platform rotates and slides a meat sample between the fixed antennas. Each position gives a slightly different view of the same cross-section.
+  - id: aperture
+    name: Synthetic aperture
+    method: Penetration-based reconstruction
+    x: 69
+    y: 28
+    note: A single horn averages over a broad area. OssiSense combines measurements from nearby positions to distinguish finer features and estimate how waves propagate through each part of the sample.
+  - id: slice
+    name: Bone cross-section
+    method: Multi-frequency artifact removal
+    x: 89
+    y: 63
+    note: Diffraction can blur bone boundaries differently at each frequency. A U-Net combines the reconstructions across frequencies to suppress these artifacts. The team compared the results with cross-sections of pork ribs and forearms.
+materials_title: Paper and conference materials
+materials:
+  - label: Published paper in the ACM Digital Library
+    url: https://dl.acm.org/doi/10.1145/3745756.3809223
+  - label: MobiSys program and public review
+    url: https://www.sigmobile.org/mobisys/2026/program/#panel-session-3-rf-perception-and-large-scale-signal-sensing
+---

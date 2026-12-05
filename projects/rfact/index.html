@@ -1,0 +1,72 @@
+---
+layout: default
+permalink: /projects/rfact/
+title: Frequency-Selective Actuation of Liquid Crystalline Elastomer Actuators with Radio-Frequency
+---
+<main class="post rfact">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="authors"><strong>Yiwen Song</strong><sup>*</sup>, Zefang Li<sup>*</sup>, Mason Zadan, Jingxian Wang, Swarun Kumar, and Carmel Majidi</p>
+    <p class="desc">RFact · <cite>Nature Communications</cite> <b>16</b>, 7292 (2025) · <a href="https://www.nature.com/articles/s41467-025-62313-9">Read the paper</a></p>
+    <p class="equal"><sup>*</sup> Equal contributions</p>
+  </header>
+
+  <section class="about-section" aria-labelledby="abstract-title">
+    <h2 id="abstract-title">Abstract</h2>
+    <p>Soft and miniaturized robots possess the capability to operate inside narrow, confined environments. However, powering soft robots inside these environments with on-board batteries or wired connections to external power supplies can significantly restrain their mobility. Similarly, wireless actuation approaches are constrained by near-field actuation, line-of-sight operation, or indiscriminate actuation of many actuators. To provide higher mobility for wireless soft robot to operate inside non-line-of-sight scenarios, we present a radio-frequency system that introduces frequency-selective actuation of liquid crystal elastomer actuators. We create liquid crystalline elastomer actuators with a low actuation temperature and embed them with conductive traces that resonate and heat by selected frequencies of radio-frequency excitation in the 2.40 GHz range. We further develop a wireless actuation platform that infers the wireless channel and beamforms towards the actuator to achieve efficient beamforming. Demonstrations show our system is capable of selectively actuating different actuators while the robot is in motion and obstructed by occlusions.</p>
+    <small>From <a href="https://doi.org/10.1038/s41467-025-62313-9">Song et al. (2025)</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</small>
+  </section>
+
+  <section class="about-section" aria-labelledby="setup-title">
+    <h2 id="setup-title">System overview</h2>
+    <p>Select a component to explore the setup.</p>
+    <div class="workbench">
+      <figure>
+        <div class="scene" data-active="array">
+          {% include rfact-scene.svg %}
+            <button class="pin pin-array" data-part="array" aria-label="1 Antenna array" aria-pressed="true">1</button>
+            <button class="pin pin-probes" data-part="probes" aria-label="2 LED probes" aria-pressed="false">2</button>
+            <button class="pin pin-traces" data-part="traces" aria-label="3 Printed traces" aria-pressed="false">3</button>
+            <button class="pin pin-lce" data-part="lce" aria-label="4 Elastomer" aria-pressed="false">4</button>
+        </div>
+        <figcaption>
+          <span class="key"><i class="rf-line"></i> RF energy</span>
+          <span class="key"><i class="film-swatch"></i> Soft actuator</span>
+          <button type="button" id="motion" hidden><span id="motion-label">Pause motion</span></button>
+        </figcaption>
+        <small>Schematic · not to scale</small>
+      </figure>
+      <div class="reader">
+        <div id="notes" aria-live="polite">
+            <article id="note-array"><h3>Antenna array</h3><p class="method">Wireless power</p><p>Six antennas illuminate the workspace. By adjusting their relative phases, the system concentrates radio energy near a chosen actuator.</p><a href="https://www.nature.com/articles/s41467-025-62313-9/figures/4">See Fig. 4a <span aria-hidden="true">↗</span></a></article>
+            <article id="note-probes"><h3>LED probes</h3><p class="method">Channel sensing</p><p>Small energy harvesters light up in the radio field. A camera records their brightness under different antenna settings, giving the controller the measurements it needs to focus power.</p><a href="https://www.nature.com/articles/s41467-025-62313-9#Sec24">Read the methods <span aria-hidden="true">↗</span></a></article>
+            <article id="note-traces"><h3>Printed traces</h3><p class="method">Frequency selection</p><p>Stretchable metal traces turn induced current into heat. Changing the length and spacing of the printed lines tunes which radio frequency heats an actuator most effectively.</p><a href="https://www.nature.com/articles/s41467-025-62313-9/figures/3">See Fig. 3 <span aria-hidden="true">↗</span></a></article>
+            <article id="note-lce"><h3>Elastomer</h3><p class="method">Thermal actuation</p><p>Heating disrupts molecular alignment and shortens the elastomer along its stretch direction. Adding Bisphenol-512 lowers its transition temperature, so less heating is needed to trigger motion.</p><a href="https://www.nature.com/articles/s41467-025-62313-9/figures/2">See Fig. 2 <span aria-hidden="true">↗</span></a></article>
+          </div>
+        <div class="browse" hidden>
+          <button id="prev" aria-label="Previous component">←</button>
+          <span id="counter">1 of 4</span>
+          <button id="next" aria-label="Next component">→</button>
+        </div>
+      </div>
+    </div>
+    <div class="parts" role="group" aria-label="Explore components">
+      <button data-part="array" aria-pressed="true">1. Antenna array</button>
+      <button data-part="probes" aria-pressed="false">2. LED probes</button>
+      <button data-part="traces" aria-pressed="false">3. Printed traces</button>
+      <button data-part="lce" aria-pressed="false">4. Elastomer</button>
+    </div>
+  </section>
+
+  <section class="about-section" aria-labelledby="movies-title">
+    <h2 id="movies-title">Supplementary movies</h2>
+    {% assign media_base = 'https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41467-025-62313-9/MediaObjects/41467_2025_62313_' %}
+    <ul>
+      <li><a href="{{ media_base }}MOESM4_ESM.mp4">Movie 2. Walking with two actuators</a></li>
+      <li><a href="{{ media_base }}MOESM6_ESM.mp4">Movie 4. Actuation through a pipe</a></li>
+      <li><a href="{{ media_base }}MOESM8_ESM.mp4">Movie 6. Crawling and lifting</a></li>
+    </ul>
+    <a href="https://www.nature.com/articles/s41467-025-62313-9#Sec28">All supplementary information</a>
+  </section>
+</main>
+<script defer src="{{ '/assets/js/project-scene.js' | relative_url }}"></script>

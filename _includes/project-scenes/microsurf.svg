@@ -1,0 +1,37 @@
+<svg class="drawing" viewBox="0 0 600 300" role="img" aria-labelledby="micro-title" xmlns="http://www.w3.org/2000/svg">
+  <title id="micro-title">Cutaway of a microwave with a patterned wall insert and a sample of food, beside a wireframe oven model and an illustrative temperature map.</title>
+  <defs>
+    <linearGradient id="case" x2=".25" y2="1"><stop stop-color="#e9edef"/><stop offset="1" stop-color="#a1afb6"/></linearGradient>
+    <radialGradient id="heat"><stop stop-color="#fff898"/><stop offset=".38" stop-color="#fbb655"/><stop offset=".7" stop-color="#dc6b5d"/><stop offset="1" stop-color="#705680"/></radialGradient>
+    <pattern id="tiles" width="15" height="15" patternUnits="userSpaceOnUse"><rect width="15" height="15" fill="#c0cfd0"/><rect x="2" y="2" width="11" height="11" rx="2" fill="#849da3" stroke="#708b91"/></pattern>
+  </defs>
+  <g stroke-linejoin="round">
+    <g class="hit" data-hit="cavity">
+      <path d="m48 85 54-29h226l-42 29z" fill="#e5e9e9" stroke="#83929b"/>
+      <path d="m286 85 42-29v139l-42 34z" fill="#92a2aa" stroke="#637780"/>
+      <rect x="48" y="85" width="238" height="145" rx="4" fill="url(#case)" stroke="#6e808a" stroke-width="2"/>
+      <path d="M59 96h179v120H59z" fill="#a6b3b4" stroke="#5f6d77" stroke-width="3"/>
+      <path d="M59 96l30 22h130l19-22zm0 120 30-24h130l19 24z" fill="#dbe0de" stroke="#8a9999"/>
+      <path d="M59 96l30 22v74l-30 24z" fill="#bdc8c6" stroke="#8a9999"/>
+      <rect x="248" y="102" width="28" height="18" rx="2" fill="#4c626a"/>
+      <circle cx="262" cy="152" r="9" fill="#dce5e6" stroke="#86989d"/><circle cx="262" cy="183" r="9" fill="#dce5e6" stroke="#86989d"/>
+      <ellipse cx="155" cy="194" rx="62" ry="12" fill="#b4c9c8" stroke="#859e9f"/>
+      <path d="m117 187 45-10 28 11-44 12z" fill="#dfba80" stroke="#95734d"/><path d="m117 187 29 13v4l-29-12zm29 13 44-12v4l-44 12z" fill="#aa8155"/>
+    </g>
+    <g class="hit" data-hit="surface">
+      <path d="M176 121h40v48h-40z" fill="url(#tiles)" stroke="#556f77" stroke-width="2"/>
+    </g>
+    <path class="waves" d="M85 134q32-18 60 2t47 5q-11 23-42 40" fill="none" stroke="#3d887b" pointer-events="none"/>
+    <g class="hit" data-hit="model" fill="none" stroke="#6a8993" stroke-width="2">
+      <path d="m365 76 35-19h94v65l-34 19h-95zm0 0h95l34-19m-34 19v65m-60-84v65l-35 19m35-19h94"/>
+      <path d="m374 88 65 1v39h-65z" opacity=".6"/>
+    </g>
+    <g class="hit" data-hit="thermal">
+      <rect x="400" y="171" width="140" height="80" rx="4" fill="#3e4d60"/>
+      <rect x="413" y="181" width="89" height="59" rx="5" fill="url(#heat)"/>
+      <g fill="#f5a458" opacity=".75"><ellipse cx="430" cy="199" rx="10" ry="7"/><ellipse cx="483" cy="221" rx="11" ry="7"/></g>
+      <g><path d="M516 184h8v12h-8z" fill="#fff898"/><path d="M516 196h8v12h-8z" fill="#fbb655"/><path d="M516 208h8v12h-8z" fill="#dc6b5d"/><path d="M516 220h8v12h-8z" fill="#705680"/></g>
+    </g>
+  </g>
+  <g font-family="sans-serif" font-size="15" fill="#3e505b" text-anchor="middle"><text x="174" y="266">Oven cutaway</text><text x="470" y="272">Thermal readout</text></g>
+</svg>

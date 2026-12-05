@@ -1,0 +1,59 @@
+<svg class="drawing" viewBox="0 0 600 330" role="img" aria-labelledby="ace-title" xmlns="http://www.w3.org/2000/svg">
+  <title id="ace-title">An access point probes a station over a 60 GHz link. 2ACE combines the beam measurements with a spectral profile that constrains how much channel energy the strongest modes carry, then recovers a channel matrix.</title>
+  <defs>
+    <linearGradient id="ace-metal" x2=".4" y2="1"><stop stop-color="#e6edef"/><stop offset="1" stop-color="#92a5af"/></linearGradient>
+    <pattern id="ace-elements" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#536f65"/><rect x="1.6" y="1.6" width="5.8" height="5.8" rx=".7" fill="#cabb91"/></pattern>
+    <g id="ace-radio">
+      <path d="M-20 64 6 71l22-7-26-7z" fill="#ccd7dc" stroke="#788b94"/>
+      <path d="M-3 61V30h8v33z" fill="url(#ace-metal)" stroke="#71858d"/>
+      <path d="m-26-27 48 8 3 53-48-8z" fill="#496259" stroke="#394f48" stroke-width="2"/>
+      <path d="m22-19 5-2 3 53-5 2z" fill="#798e83"/>
+      <rect x="-20" y="-20" width="37" height="37" fill="url(#ace-elements)" transform="matrix(1 .16 .05 1 0 0)"/>
+      <circle cx="-18" cy="20" r="2" fill="#cfbd90"/>
+    </g>
+    <pattern id="ace-coarse" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#799498"/></pattern>
+    <pattern id="ace-fine" width="8.5" height="8.5" patternUnits="userSpaceOnUse"><path d="M8.5 0H0V8.5" fill="none" stroke="#799498"/></pattern>
+  </defs>
+  <g stroke-linejoin="round">
+    <g class="hit" data-hit="link">
+      <rect x="30" y="21" width="251" height="119" fill="transparent"/>
+      <use href="#ace-radio" transform="translate(74 65) scale(.75)"/>
+      <use href="#ace-radio" transform="translate(232 65) scale(-.75 .75)"/>
+      <path class="waves" d="M98 65h110M98 60l55-24 55 24" stroke="#47856d" fill="none"/>
+      <g font-family="sans-serif" font-size="14" fill="#3e505b" text-anchor="middle">
+        <text x="153" y="87">60 GHz</text>
+        <text x="74" y="138">Access point</text><text x="232" y="138">Station</text>
+      </g>
+    </g>
+    <g class="hit" data-hit="profile" font-family="sans-serif" fill="#3e505b">
+      <rect x="320" y="20" width="265" height="123" fill="transparent"/>
+      <text x="363" y="39" font-size="15">Cumulative channel energy</text>
+      <g font-size="13">
+        <text x="345" y="73">Top 3</text><text x="345" y="99">Top 6</text>
+        <text x="522" y="73">≥75%</text><text x="522" y="99">≥95%</text>
+      </g>
+      <path d="M389 69h120m-120 26h120" stroke="#dce9e6" stroke-width="8"/>
+      <path d="M389 69h90m-90 26h114" stroke="#4e7a77" stroke-width="8"/>
+      <text x="453" y="135" font-size="13" text-anchor="middle">Example bounds for a 32 × 32 channel</text>
+    </g>
+    <path d="M150 149v38m-5-6 5 6 5-6M445 148v16H150" fill="none" stroke="#89979f" stroke-width="2"/>
+    <g class="hit" data-hit="recovery">
+      <rect x="94" y="210" width="68" height="51" rx="2" fill="#e3eae8" stroke="#778b8d"/>
+      <rect x="94" y="210" width="68" height="51" fill="url(#ace-coarse)"/>
+      <path d="M173 235h21m-6-5 6 5-6 5" fill="none" stroke="#849a9b" stroke-width="2"/>
+      <rect x="204" y="210" width="68" height="51" rx="2" fill="#e3eae8" stroke="#778b8d"/>
+      <rect x="204" y="210" width="68" height="51" fill="url(#ace-fine)"/>
+    </g>
+    <path d="M292 235h61m-7-6 7 6-7 6" fill="none" stroke="#89979f" stroke-width="2"/>
+    <g class="hit" data-hit="csi">
+      <rect x="391" y="203" width="95" height="65" rx="3" fill="#dce9e6" stroke="#788e92"/>
+      <path d="M398 209h17v17h-17zm17 17h17v17h-17zm34 17h17v17h-17z" fill="#85ada0"/>
+      <path d="M415 209h17v17h-17zm17 17h17v17h-17zm34 17h17v17h-17z" fill="#4e7a77"/>
+      <path d="M391 203h95v65h-95z" fill="url(#ace-coarse)"/>
+    </g>
+  </g>
+  <g font-family="sans-serif" font-size="15" fill="#3e505b" text-anchor="middle">
+    <text x="182" y="288">Multi-resolution recovery</text>
+    <text x="442" y="288">Channel estimate</text>
+  </g>
+</svg>

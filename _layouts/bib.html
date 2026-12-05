@@ -23,7 +23,7 @@
     {% if entry.type == "thesis" %}
       {{reference}}
     {% else %}
-      <div class="title">{{entry.title}}</div>
+      <div class="title">{% if entry.project_url %}<a href="{{ entry.project_url | relative_url }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif %}</div>
       <div class="author">
         {% for author in entry.author_array %}
           {% assign author_is_self = false %}
